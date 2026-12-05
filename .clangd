@@ -1,0 +1,10 @@
+CompileFlagsIf:
+  PathMatch: (kernel|user)/.*
+CompileFlags:
+  Add: [--target=riscv64-unknown-elf]
+  Remove: [-fno-tree-loop-distribute-patterns, -fno-reorder-blocks]
+---
+If:
+  PathMatch: kernel/.*\.h
+Diagnostics:
+  Suppress: "*"

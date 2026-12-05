@@ -13,9 +13,9 @@
 // each function's config space region).
 #define PCI_CFG_VENDOR_ID 0x00 // 16-bit vendor ID (low half of first dword)
 #define PCI_CFG_DEVICE_ID 0x02 // 16-bit device ID (high half of first dword)
-#define PCI_CFG_COMMAND 0x04   // 16-bit command register
-#define PCI_CFG_STATUS 0x06    // 16-bit status register
-#define PCI_CFG_BAR0 0x10      // first Base Address Register
+#define PCI_CFG_COMMAND   0x04 // 16-bit command register
+#define PCI_CFG_STATUS    0x06 // 16-bit status register
+#define PCI_CFG_BAR0      0x10 // first Base Address Register
 
 // PCI command register bits (offset 0x04) -- these enable the
 // device to actually respond to memory and bus-master transactions.
